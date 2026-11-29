@@ -1,5 +1,80 @@
 # Changelog
 
+## 1.8.84
+
+_Released: 2026-11-29_
+
+### Features
+- add fan_switch type, show entity context in type modal, fix i18n & GlassSwitch guard (#817)
+- add fan_switch type, show entity context in type modal, fix i18n & GlassSwitch guard (#817)
+- refine compact mobile bottom nav size and expand on page swipe (#584)
+- compact mobile bottom nav capsule on scroll and idle (#584)
+- render full rich ChatMessageRow elements in TopBar mini-chat popover (#846)
+- add Activity page Energy Consumption view with charts and room/device breakdown (#834)
+- add iOS Siri App Intents + bridge and Android floating orb overlay + settings toggle (#453)
+- add iOS Siri App Intents and Android floating orb overlay + quick tile (#453)
+- unify room occupancy with Wasp-in-a-Box and sticky human activity (#709)
+- enable floating orb in wall kiosk mode and add HA Assist conversation agent (#808)
+- add background sampler, regional tariff & dashboard widget (#833)
+- polish TopBar search dropdown, portal blur, system-room filter & mini-chat options (#624)
+- implement unified TopBar Glass Command Palette (Cmd+K) and direct Maestro dispatch (#624)
+- add cultural/external holiday scopes, glass tooltips & 15-locale i18n (#757)
+- display Shabbat, holidays, and holiday eves in monthly calendar (#757)
+- phase 1 per-entity power metering, wattage estimation & entity settings field (#832)
+- phase 1 per-entity power metering, wattage estimation & entity settings field (#832)
+- sync live count store, 1x1 zigzag tiles, and gravity backfill (#813)
+- overhaul AddWidgetModal to entity-first catalog and flexible widget footprints (#530)
+- polish sun-like orb, relocate settings to System, and add multi-variant 15-locale audio (Refs #829) (#829)
+- add hey_maestro ONNX model, fix wake-word & orb cleanup
+- dynamic in-grid zigzag auto-sizing and display-only reflow (#813)
+- complete Tier 0/1 ElevenLabs audio, mobile liveConfig, and on-device openWakeWord
+- wire MediaRecorder VAD quick voice, chimes, auto-followup & Gemini Live orb (#807)
+- add 64px gold-vortex Maestro Orb, flick edge-snap & 3-gesture capsule across all shells (#807, Refs #454) (#454, #807)
+- add floating Gold-Fire Maestro Orb, edge-snap & 3-gesture capsule across all shells (#807, Refs #454) (#454, #807)
+
+### Bug Fixes
+- satisfy strict typecheck in useEnergySummary and energy-aggregator (#834)
+- exclude boiler/appliance switches from switch action binding (#822)
+- exclude boiler/appliance switches from switch action binding (#822)
+- persist last snapshot locally and prevent broken startup state (#803)
+- resolve TS2322, unused import, 2x1 test expectation, and docs (#813)
+
+### UI / UX & Improvements
+- split language-specific ignored terms in audit-i18n (#833)
+
+### Maintenance & DevOps
+- auto update working tree
+- remove mini-chat debug log and fix AddonHeader composer types (#846)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- document IGNORED_EXACT_STRINGS in tools/audit-i18n.py (#833)
+- auto update working tree
+- preserve #387 test alongside #803 startup resilience regression (#387, #803)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #387, #453, #454, #530, #584, #624, #709, #757, #803, #807, #808, #813, #817, #822, #829, #832, #833, #834, #846
+
 ## 1.8.70
 
 _Released: 2026-11-27_

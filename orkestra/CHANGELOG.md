@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.8.109
+
+_Released: 2026-11-29_
+
+### Features
+- add dedicated Notifications & User Preferences page with per-screen Maestro aura and native OS bridges (#879)
+- deduplicate multi-stream cameras and support water_heater_switch/heater_switch (#849)
+- per-device active state eligibility and transient cover metering (#849)
+
+### Bug Fixes
+- gate join request and approval emails by user notification preferences (#879)
+- re-export NotificationsPreferencesPage from root index.ts (#879)
+- allow dragging Quick Shortcuts glass container in edit mode (#868)
+
+### Maintenance & DevOps
+- update expected channelIds and guest nav tabs (#879)
+- align push channels, guest settings nav, and joinNotificationsPush mocks (#879)
+- guard ga on dev/main, add pre-merge dirty check in sm, and enhance nb branch flow
+- fix strict null checks and i18n mock in #868 regression tests (#868)
+- fix i18n mock and mouse drag target in #868 regression tests (#868)
+- auto update working tree
+
+**Tickets:** #849, #868, #879
+
 ## 1.8.106
 
 _Released: 2026-11-29_

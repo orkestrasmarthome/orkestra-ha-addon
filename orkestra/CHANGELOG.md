@@ -1,5 +1,63 @@
 # Changelog
 
+## 1.8.106
+
+_Released: 2026-11-29_
+
+### Features
+- auto-scroll and glow-highlight newly added widgets (#840)
+- add join-home request and approval notifications across chat, push, and email (#641, #644)
+- add intent-specific energy fast-path replies across 15 locales (#866)
+- add 15-locale fast-path local matcher for energy queries (#866)
+- deterministic fast-path nickname prompt & filter error turns from history (#682)
+- use Maestro nickname in text greeting fast-path (#682)
+- increase modal backdrop blur to 120px and unify remaining modals (#839)
+- unify glass modal blur and translucent white/5 surfaces (#839)
+- upgrade rg with parallel DAG execution, live footer, ETA & timing stats (#653)
+- upgrade rg with parallel DAG execution, live footer, ETA & timing stats (#653)
+- add device & entity rename modal with HA registry & entity_id sync
+- redesign transactional emails with unified layout, brand logo and RTL polish (#775)
+- vertical scroll room/zone navigation and long-press preview (#596)
+- add sliding drag pill and smooth scroll to vertical sidebar (#628)
+- minimal resting state while playing with hover/tap reveal (#786)
+- redesign TopBar Maestro chat popover to match Glass Design System (#862)
+- display entity capabilities as Glass pills in Entity Settings modal header (#823)
+- auto-add home_header and active_devices widgets with one-time migration (#697)
+- add energy consumption and read-only sensor query tools for Chat and Live Voice (#483)
+
+### Bug Fixes
+- load onnxruntime-web lazily from CDN to eliminate 28MiB WASM bundle bloat (#914)
+- load onnxruntime-web lazily from CDN to eliminate 28MiB WASM bundle bloat (#914)
+- mock ui-components in timeFormatStore test and persist timeFormat in E2E stub
+- guard push dismiss plugin methods and prevent unhandled teardown rejections in CI
+- disable TTS voice replies in regular text chat; keep active only in Maestro Aura (#896)
+- stabilize vertical room navigation, two-stage peek, nav clipping and real-time pill sync
+- remove unsupported rateLimit field from GraphQL mutations
+- type HA registry update payloads with MessageBase type field
+- use onCheckedChange on GlassSwitch and update RenameEntityModal test
+- refine vertical page slide-in portal and gesture cleanup (#596)
+- pin home_header top, append active_devices at bottom, and wire brain migration (#697)
+
+### Maintenance & DevOps
+- fix fake-timer deadlock in new widget highlight tests (#840)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- decompose ChatPanel.tsx into modular hooks & helpers (#885)
+- auto update working tree
+- auto update working tree
+- polish terminal layout, alignment, parallel DAG runner & live failure streaming (#876)
+- optimize GitHub Project #2 GraphQL usage with shared cache, 1-pt lookups & batched mutations (#2)
+- update AddHomeModalView blur assertion to 120px (#839)
+- add monorepo large-files audit, decomposition plan, and non-blocking size guardrail
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add defaultHomeWidgetsV1 flag and update mock in userDeltaSync test (#697)
+- auto update working tree
+
+**Tickets:** #2, #483, #596, #628, #641, #644, #653, #682, #697, #775, #786, #823, #839, #840, #862, #866, #876, #885, #896, #914
+
 ## 1.8.84
 
 _Released: 2026-11-29_

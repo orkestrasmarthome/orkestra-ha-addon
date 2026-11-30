@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.8.125
+
+_Released: 2026-11-30_
+
+### Features
+- replace native HTML title tooltips with unified GlassTooltip (#897)
+- replace native HTML title tooltips with unified GlassTooltip (#897)
+
+### Bug Fixes
+- remove 'Siri' from AskMaestroIntent description to satisfy ITMS-90626
+- prevent GlassTooltip narrow wrapping near viewport edge and remove unused capsJoined (#897)
+
+### Maintenance & DevOps
+- upload signed AAB artifact and support draft release status
+
+**Tickets:** #897
+
 ## 1.8.122
 
 _Released: 2026-11-30_

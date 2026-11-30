@@ -1,5 +1,45 @@
 # Changelog
 
+## 1.8.122
+
+_Released: 2026-11-30_
+
+### Features
+- organic gooey gum peel-off bridge with 100px detach threshold (#921)
+- wake-up pop-out, sticky peel-off drag, idle zzz sleep, listening chime & reliable close (#921)
+- redesign Room Summary Management modal (#899)
+- delivery status checkmarks, live progress, cancel & retry (#902)
+- refine message checkmarks, typing dots, live tool progress, retry and cancel (#902)
+- improve layout and responsiveness of Profile, Homes & Users cards (#920)
+- filter auxiliary sub-entities and enforce physical-device deduplication (#841)
+- add anomaly alerts, monthly/yearly summaries and notification category integration (#835)
+- add anomaly alerts, monthly/yearly summaries and mute toggle (#835)
+- add anomaly alerts, monthly/yearly summaries and mute toggle (#835)
+- unify all transactional email templates to white/gold layout (#907)
+
+### Bug Fixes
+- remove unused orbX variable in OrbEdgeEffects (#921)
+- always run iOS and Android deploys on main releases
+- fix iOS AppIntents build errors and migrate Android Play upload track to tracks
+- stabilize Vitest/E2E experimental suites and resolve rt auto-retry hang
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- remove stray file and unused GeneralSettings import (#835)
+- auto update working tree
+- auto update working tree
+- split ui-builder/ui-pages.ts by page domain (#888)
+- modularize commandOrchestrator into focused modules (#887)
+- split billingController and lib/paddle into domain modules (#886)
+
+**Tickets:** #835, #841, #886, #887, #888, #899, #902, #907, #920, #921
+
 ## 1.8.109
 
 _Released: 2026-11-29_

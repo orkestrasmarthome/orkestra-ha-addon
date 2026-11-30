@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.8.135
+
+_Released: 2026-11-30_
+
+### Bug Fixes
+- share unlocked AudioContext for iOS VAD and prevent unlockReplyAudio race (#953)
+- fix Maestro Orb iOS audio/mic and bundle brain-gateway audio assets (#953)
+
+### Maintenance & DevOps
+- resolve fsm-audio asset paths relative to test file (#953)
+- auto update working tree
+
+**Tickets:** #953
+
 ## 1.8.134
 
 _Released: 2026-11-30_

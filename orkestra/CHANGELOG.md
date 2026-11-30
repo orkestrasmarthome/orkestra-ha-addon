@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.8.134
+
+_Released: 2026-11-30_
+
+### Features
+- redesign sign-in and sign-up pages with unified glass UI (#898)
+- add real-time search bar to Home Layout & Entities page (#854)
+
+### Bug Fixes
+- map search groups to PanelGroup, soften search focus border, and fix search test (#854)
+- lock mobile chat RTL width and restore horizontal page swipe (#954)
+- lock mobile chat RTL width and restore horizontal page swipe (#954)
+- abort server-side LLM and tool execution on request cancel
+- fix optimistic guest disconnect state and add spinner to ActiveGuestCardView (#906)
+- show SignOutConfirmModal with spinner from TopBar avatar menus (#906)
+- add loading spinner and optimize logout/disconnect response (#906)
+- restore chat index exports and fix MaestroOrbHost JSX wrapper
+- unify Android floating bubble with Maestro orb, add in-place voice/text capsule, fix crashes & deduplicate in-app orb
+- prevent bubble footer overflow caused by unconditional GlassTooltip wrapper (#945)
+- stop checkout retry loop and exit skeleton on Paddle 403 error
+
+### Maintenance & DevOps
+- auto update working tree
+- configure jsdom and ResizeObserver stub for HierarchyBrowser search test (#854)
+- fix GlassTooltip unit test regressions and stabilize time-format E2E (#959)
+- stabilize CheckoutPage error test mocks and jsdom env
+- mock publishClockHourCycle in CheckoutPage error test
+
+**Tickets:** #854, #898, #906, #945, #954, #959
+
 ## 1.8.125
 
 _Released: 2026-11-30_

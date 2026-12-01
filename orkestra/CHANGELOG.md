@@ -1,5 +1,43 @@
 # Changelog
 
+## 1.8.149
+
+_Released: 2026-12-01_
+
+### Features
+- native mobile Google OAuth ticket exchange & username sign-in parity (#966)
+- split ceiling fan and integrated light into separate widgets with native modals (#974)
+- unify subpages layout and move notifications under system (#988)
+- redesign Active Devices widget for compact/narrow spaces (#950)
+
+### Bug Fixes
+- pass actingUser on reset relay and clear local deltas (#997)
+- fallback to MediaRecorder on Android not-allowed and localize mic permission notice
+- open native entity modal from RoomFanWidget and fix test prop types (#974)
+- audit and complete missing Hebrew and 15-locale translations across Settings and app pages (#987)
+- widen onService return type for DispatchService compatibility (#979)
+- auto-close detail modal after starting cleaning (#979)
+- update broken Release Center URL to admin.orkestra-assistant.com (#973)
+- align swipe-back gesture direction with RTL/LTR layout
+
+### Maintenance & DevOps
+- document native Google OAuth setup, clients matrix, and prod verification
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- optimize Vitest CPU & RAM usage without reducing coverage (#933)
+- optimize Vitest CPU & RAM usage without reducing coverage (#933)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add jsdom environment and cleanup in VacuumDetailModal test (#979)
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #933, #950, #966, #973, #974, #979, #987, #988, #997
+
 ## 1.8.138
 
 _Released: 2026-12-01_

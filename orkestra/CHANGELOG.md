@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.8.138
+
+_Released: 2026-12-01_
+
+### Bug Fixes
+- align RTL/LTR swipe-back direction in settings subpages (#955)
+- add back button header to Notifications & Preferences settings subpage (#955)
+- bind ClimateWidget details modal to widget entity and ignore disabled fallback thermostats (#936)
+- stop thinking melody reliably on iOS read-only volume (#982)
+
+**Tickets:** #936, #955, #982
+
 ## 1.8.135
 
 _Released: 2026-11-30_

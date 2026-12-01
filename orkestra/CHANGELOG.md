@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.8.152
+
+_Released: 2026-12-01_
+
+### Features
+- polish collapsed hierarchy rail alignment, glow pill and test types (#970)
+- unify collapsible area tree rail with settings nav (#970)
+- unify collapsible area tree rail with settings nav (#970)
+
+### Bug Fixes
+- omit Origin header on pk_live_ native Clerk FAPI requests
+
+### Maintenance & DevOps
+- auto update working tree
+- prevent Docker Buildx builder container leaks on self-hosted runners (#1001)
+- auto update working tree
+
+**Tickets:** #970, #1001
+
 ## 1.8.149
 
 _Released: 2026-12-01_

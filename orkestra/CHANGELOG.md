@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.8.155
+
+_Released: 2026-12-01_
+
+### Features
+- fallback Maestro chat to cloud when Local Brain is offline (#949)
+- add Discovery gate type, 15-locale i18n & GateAdapter close key (#852, #1008)
+
+### Bug Fixes
+- select valid User fields and pass undefined to resolveChatModel
+- dispatch Home Connect active_program on Play, Chat & Live (#998)
+
+### Maintenance & DevOps
+- auto update working tree
+
+**Tickets:** #852, #949, #998, #1008
+
 ## 1.8.152
 
 _Released: 2026-12-01_

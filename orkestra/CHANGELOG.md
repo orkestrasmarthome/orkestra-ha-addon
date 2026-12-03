@@ -1,5 +1,105 @@
 # Changelog
 
+## 1.8.191
+
+_Released: 2026-12-02_
+
+### Features
+- display app version footer on login screens and env badge (#1070)
+- advanced theming, background library, custom color picker & adaptive contrast (#1053)
+- add WalkMe Task 4 interactive voice guide for wizard summary (#1114)
+- add 5-step WalkMe voice and spotlight guide for wizard rooms stage (#1108)
+- switch update icon to Rocket and add dev mock flag
+- add one-tap and auto-update for HA add-on server (#1023)
+- prefetch personalized TTS and polish post-pair spotlight sequence (#1074)
+- unlimited guests, LAN-only remote blocking & per-user permissions backend (#1055)
+- per-user permissions, unlimited guests & LAN-only remote blocking (#1055)
+- add speaker Spotify support detection and dynamic local radio fallback (#1067)
+- add GitHub Actions workflow runs tracking and visibility (#1024)
+- wire Maestro interactive WalkMe guide into Setup Wizard (#1074)
+- Clerk-compliant username sanitization, passwordEnabled guard & full Clerk backfill (#1005)
+- clean-slate Maestro WalkMe foundation & mobile pairing migration (#880)
+- tune bottom nav scroll compact animation to 2s linear with delay (#981)
+- add smooth expand/collapse animations to nav sidebars and delayed scroll compacting to bottom nav (#981)
+
+### Bug Fixes
+- resolve cloud fallback offline errors, JSON leak, navigation & cloud preferences (#1019)
+- pass onCheckedChange to GlassSwitch
+- re-export AddonUpdateSection from package entrypoint
+- clear auth spotlight on pair and only complete voice lines on play (#1074)
+- declare MODIFY_AUDIO_SETTINGS in AndroidManifest for WebView mic capture
+- prevent Turnstile duplicate render and handle missing requirements on /sso-callback (#1096)
+- prevent Active Devices widget horizontal overflow on narrow mobile cells (#1022)
+- type cur parameter in MaestroGuideProvider setRect updater
+- type cur parameter in MaestroGuideProvider setRect updater
+- add common.saving/saveChanges across 15 locales and enable jsdom in ProfileSettingsPage test (#977)
+- complete missing settings.common save keys and add ProfileSettingsPage regression test (#977)
+- include camera_stream in Add Widget picker and support localized widget type search
+- stretch calibration wizard room and category rows to full width (#1010)
+- open unified Glass modal for advanced lighting (#869)
+- resolve review findings, scrim token, mobile routing & tests (#880)
+- add required Room.zoneId and SettingsTabDef.descriptionKey in nav tests (#981)
+- apply smooth width/padding transition to HierarchySidebar aside (#981)
+- add jsdom env to nav tests and apply smooth rail transitions (#981)
+
+### UI / UX & Improvements
+- decompose AddTriggerPickerModal into modular units (#1040)
+- show DEV instead of LOCAL in EnvironmentCornerBadge (#1070)
+- decompose useHierarchyWorkspace into modular workspace units (#1037)
+
+### Maintenance & DevOps
+- decompose ChatMessageRow.tsx into modular chat/row units (#1039)
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- clean up duplicate divider in secrets-and-tokens doc (#1014)
+- add persistent Azure CLI Service Principal auth helper (#1014)
+- remove temporary debug logs from summary walkme (#1114)
+- auto update working tree
+- auto update working tree
+- decompose types/home.ts into modular units (Refs #1029) (#1029)
+- auto update working tree
+- remove temporary cloud chat debug log (#1019)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- mock i18n in SsoCallback test
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- decompose grouping.ts into modular units (#1036)
+- decompose grouping.ts into modular units (#1036)
+- decompose and remove legacy classifiers (#1028)
+- remove duplicate test block in entityStateSemantics.test.ts (#1038)
+- decompose entityStateSemantics.ts into modular semantics units (#1038)
+- decompose gridLayout.ts into modular units (#1034)
+- fix DeviceType fixtures in grouping.test.ts
+- decompose grouping.ts into modular units (#1030)
+- extract transport, dedup, and relay guard modules from SmartNetworkClient (#889)
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- decompose HomeLocationSection into modular location units (#1031)
+- decompose TriggerSection and ActivityJourneyGraph (#890)
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- save pending changes before merge
+- save pending changes before merge
+- auto update working tree
+
+**Tickets:** #869, #880, #889, #890, #977, #981, #1005, #1010, #1014, #1019, #1022, #1023, #1024, #1028, #1029, #1030, #1031, #1034, #1036, #1037, #1038, #1039, #1040, #1053, #1055, #1067, #1070, #1074, #1096, #1108, #1114
+
 ## 1.8.155
 
 _Released: 2026-12-01_

@@ -1,5 +1,68 @@
 # Changelog
 
+## 1.8.213
+
+_Released: 2026-12-03_
+
+### Features
+- add per-page Settings spotlight cues and smooth auto-scroll (#1161)
+- add Settings Hub and per-tab contextual guides (#1137)
+- add WalkMe coverage audit guardrail, reload/spotlight E2E assertions & docs sync (#1136)
+- add WalkMe coverage audit guardrail, reload/spotlight E2E assertions & docs sync (#1136)
+- add Living Home Activity tour row to MaestroGuidesCard (#1135)
+- add Living Home Activity tour across tabs and drilldowns (#1135)
+- add contextual hover explanations for all dashboard widget types (#1134)
+- add contextual hover explanations for all dashboard widget types (#1134)
+- polish unlimited guest icon badge, spinner, modal dedupe & webhook guard (Refs #1059) (#1059)
+- polish unlimited guest badge, MemberEditModal toggle, webhook guard & tests (Refs #1059) (#1059)
+- add Spaces structure tour and fix spotlight target measurement (#1133)
+- map generic colors to 16 curated background presets across Maestro Fast-Path, Live, and Chat (#1054)
+- global plural/neutral user addressing, masculine voice & Hebrew WalkMe home-page copy (#1131)
+- complete 15-locale audio generator dry-run, unit parity & E2E coverage (#1077)
+- add Settings Replay Hub and cloud walkthrough progress sync (#1076)
+- add 3-layer interactive dashboard WalkMe tour (#1075)
+
+### Bug Fixes
+- restore Map generic type on pending state in AddConditionPickerModal
+- populate req.localUser in resolveOptionalCallerRole for guest user-config (#1141)
+- prevent useAppBoot openLocalLogin race during guest LAN handoff (#1141)
+- render square full-width icon buttons in wizard icon picker grids
+- handle nullable existing member in webhook guestExpiresAt (Refs #1059) (#1059)
+- single voice session lock, mic/status telemetry & edge-snap dock disconnect (#1065)
+- enforce single voice session lock, distinct orb states & edge-snap disconnect (#1065)
+- LAN handoff 403 denied flow, direct join request, and tablet fingerprint persistence
+- pass required onSwitchToText prop to MaestroVoiceCapsule
+
+### UI / UX & Improvements
+- decompose AddConditionPickerModal into modular units (#1042)
+- decompose ConditionSection into modular units
+- decompose ConditionSection into modular units
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- decompose DashboardApp into chrome, session hook and helpers (#1027)
+- auto update working tree
+- auto update working tree
+- decompose CheckoutPage.tsx into modular units (#1032)
+- decompose CheckoutPage.tsx into modular units (#1032)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add 4 WalkMe E2E automation suites and document mandatory WalkMe coverage (#1140)
+- auto update working tree
+- clean debug logs and fix MaestroVoiceCapsule typecheck (#1075)
+- auto update working tree
+
+**Tickets:** #1027, #1032, #1042, #1054, #1059, #1065, #1075, #1076, #1077, #1131, #1133, #1134, #1135, #1136, #1137, #1140, #1141, #1161
+
 ## 1.8.191
 
 _Released: 2026-12-02_

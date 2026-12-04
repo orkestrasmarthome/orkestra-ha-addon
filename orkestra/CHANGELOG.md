@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.8.240
+
+_Released: 2026-12-04_
+
+### Features
+- add language requests, multi-image feedback & admin triage
+- add language request modal, authenticated feedback tracking, and admin triage (#447)
+- add inline color-coded per-user permissions UI (#1103)
+- add Shabbat and holiday behavior modes (#843)
+
+### Bug Fixes
+- sync isInverted in local-addon hierarchy & cover cache (#1182)
+- add missing prisma migration for LocalMember, LocalUserEntityAccess, GateSchedule and extend migration guard
+
+### Maintenance & DevOps
+- decompose automation.tool.ts into modular units (#1043)
+- decompose remote-tunnel.service.ts into modular units (#1045)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- decompose ConfigGridPage.tsx into modular configGrid units (#1035)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #447, #843, #1035, #1043, #1045, #1103, #1182
+
 ## 1.8.232
 
 _Released: 2026-12-04_

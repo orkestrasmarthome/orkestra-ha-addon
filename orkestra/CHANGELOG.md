@@ -1,5 +1,64 @@
 # Changelog
 
+## 1.8.232
+
+_Released: 2026-12-04_
+
+### Features
+- add Android TV actionable overlays, camera PIP and remote quick bar (#851)
+- proactive automation improvement engine with one-tap apply and rollback (#1071)
+- add per-device live activity minimum duration threshold (#1063)
+- mark setup-wizard completed in cloud preferences on home READY (#1120)
+- context-aware voice-first Maestro pairing guide, spotlights & 15-locale audio (#1163)
+- voice-first Maestro pairing guide, orb & spotlights across web and mobile (#1163)
+- auto-detect inverted shutter direction from history (#1129)
+- minimalist visual states, wall-squish morphing & baked mobile-safe chimes
+- show bottom warning banner when gt opens or claims an In Progress ticket (#1174)
+- add touch-safe contextual triggers and MobileGuideShell lifecycle (#1119)
+- optimize Maestro Fast Voice latency, raw audio LLM fallback & edge-snap disconnect (#1066)
+
+### Bug Fixes
+- break circular import between scenario-pipeline.wiring and scenario-runtime
+- add migration for guestDisconnectedAt and updatedAt defaults (#1170)
+- use entity_id in getEntityCategory calls (#1071)
+- export ScenarioImprovementDto, fix titleMap signature, and complete 15-locale i18n (#1071)
+- filter broken entity replacements by taxonomy category and parent deviceType (#1071)
+- require same room and type for broken entity replacement (#1071)
+- fix titleMap return type annotation (#1071)
+- improve GitHub Releases/Actions upstream error handling and diagnostics (#1166)
+- avoid duplicate Maestro orb on unpaired home (#1163, refs #1184) (#1163, #1184)
+- guard indexed elements in shutter-inversion detector
+- use --from-config-datasource in Prisma 7 migrate diff check
+- stabilize advanced-theming and walkme-mobile experimental specs
+- tighten event ingest, add daily schedule miner, and fix semantic enrichment (#1064)
+- add missing #1055 prisma migration, schema-sync guard & prod DB runbook (#1055)
+- add mobile /audio proxy, phone-only hint filtering, and green tests (#1119)
+
+### UI / UX & Improvements
+- unify improvement banner and diff cards to bg-white/5 (#1071)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- decompose device-inventory.ts into modular units (#1047)
+- auto update working tree
+- decompose gateway.routes.ts into modular sub-routers (#1044)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add ShutterInversionSuggestion prisma migration (#1129)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #851, #1044, #1047, #1055, #1063, #1064, #1066, #1071, #1119, #1120, #1129, #1163, #1166, #1170, #1174, #1184
+
 ## 1.8.213
 
 _Released: 2026-12-03_

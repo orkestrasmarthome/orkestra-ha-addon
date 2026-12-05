@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.8.246
+
+_Released: 2026-12-05_
+
+### Features
+- add contextual gradual feature discovery engine (#881)
+- dedicated gate widget design, gate icon & open-only mode (#1178)
+
+### Bug Fixes
+- exclude wall switch components from auto-widgets and automations (#1128)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- fix nested it in gateUtils.test and update guide hint count (#1128)
+- add unified camera detection & maestro vision architecture spec
+- auto update working tree
+- split hierarchy entity mutations into focused hooks (#1026)
+- decompose useHomeHierarchy into mappers and mutation hooks (#1026)
+- decompose calibration.service.ts into modular units (#1046)
+
+**Tickets:** #881, #1026, #1046, #1128, #1178
+
 ## 1.8.240
 
 _Released: 2026-12-04_

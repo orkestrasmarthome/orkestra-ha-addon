@@ -1,5 +1,80 @@
 # Changelog
 
+## 1.8.274
+
+_Released: 2026-12-05_
+
+### Features
+- automate ticket lifecycle, QA checklists, and validated gt new (#1298)
+- add self-hosted autonomous dev agent daemon with pluggable LLM fallback and worktree rg/rt loops (#693)
+- autonomous AI agent implementer engine with cursor-cli fallback and visual diff (#694)
+- complete feedback intake, localized pill links, ticket focus & history persistence
+- direct feedback, bug report & language request intake via Action-FSM
+- auto-assign created issues to Project #2 sprint, send Telegram confirmation & add debug logs (#2, #1295)
+- codebase-aware pre-issue AI triage via Azure/GitHub API, email+telegram digest, review loop & admin docs/dev-emails (#1295)
+- split release and tasks telegram notification groups (#1291)
+- showcase Maestro card & guided flip UX (#1218)
+- add manual admin AI triage button and complete 15-locale i18n parity (#1208)
+- add AI triage with Telegram quick-actions, Hebrew i18n and GlassTooltip in admin feedback (#1208)
+- add two-stage AI feedback agent workflow, cloud sync and admin approval UI (#1208)
+- 2-state activity visibility (all/own_only) and tailored tooltips (#1262)
+- move Apps & Features (Home Activity) into permissions tree (#1262)
+- trigger guides only on first open/add and add mobile settings guides (#1199)
+- trigger guides only on first open/add and add mobile settings guides (#1199)
+- track feedback & language hover hints under settings-hub (#1210)
+- add feedback & language request guides, audio and E2E (#1210)
+- add two-stage arriving & approaching home backend flow (#1069)
+- add two-stage arriving and approaching home automation flow (#1069)
+- default mobile search to all with inline active filter chip (#1202)
+- localize feedback emails to 15 locales and add dark-mode safe email styling (#1206)
+- add Figma screenshot capture pipeline and Admin Portal Visual Hub gallery (#458)
+- configurable home activity visibility permissions (#1062)
+- wire iOS Siri credential sync on login, home switch and logout (#805)
+- add autonomous HA device discovery and onboarding agent (#452)
+
+### Bug Fixes
+- preserve @orkestra/ui-components exports in ChatPanel onboarding test mock
+- ensure safe fallback labels for feedback confirmation chips
+- use dir=auto for developer triage email digest
+- prevent Active Devices widget overflow and neighbor overlap on web grid (#1215)
+- allow mobile /app/settings/homes subpage and fix SettingsNav test mock (#1200)
+- adapt settings pages for mobile and split user subpages (#1200)
+- adapt settings shell and subpages for small and mobile screens (#1200)
+- keep Home Planning route on click and reload without mutating server setupStage (#1246)
+- include all actionable entity types and cameras in default search results (#1268)
+- forward activityVisibility in putHomePermissionsMatrix (#1262)
+- fix activity calendar visibility scope and web-portal exports (#1062)
+- use SmartNetworkContext isLocal/connectionGeneration and add Maestro Siri alias (#805)
+
+### UI / UX & Improvements
+- allow 2-line wrap for Apps & System Features tree row (#1262)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- decompose guest.service.ts into modular units (#1050)
+- auto update working tree
+- auto update working tree
+- decompose billingSync.service.ts into modular units (#1051)
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- update unique id/audioKey count assertions to 46 (#1210)
+- update dashboardGuideScript line count to 46 (#1210)
+- auto update working tree
+- align architecture doc with backend-only #1069 scope (#1069)
+- auto update working tree
+- decompose areaView.ts into modular units (#1033)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- update featurePermissions expectation with default activityVisibility (#1062)
+- save pending changes before merge
+
+**Tickets:** #2, #452, #458, #693, #694, #805, #1033, #1050, #1051, #1062, #1069, #1199, #1200, #1202, #1206, #1208, #1210, #1215, #1218, #1246, #1262, #1268, #1291, #1295, #1298
+
 ## 1.8.246
 
 _Released: 2026-12-05_

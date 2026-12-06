@@ -1,5 +1,51 @@
 # Changelog
 
+## 1.8.291
+
+_Released: 2026-12-06_
+
+### Features
+- add explicit third-party AI data sharing consent modal & Privacy Policy update (#1330)
+- switch & link badge icons + unified water heater modal (#1321)
+- modular QuickActionEditor, capability-aware actions & shared Glass picker modals
+- add unified camera detection pipeline and secure snapshot proxy (#1225)
+
+### Bug Fixes
+- preserve env fields via importOriginal in ha.connection.service-call.test
+- skip REST fallback on HA service_validation_error and surface 4xx detail
+- skip REST fallback on HA service_validation_error and surface 4xx detail
+- target active devices widget and persist whats-new seen state
+- harden iPadOS PCM capture and hide mic when Live voice is unavailable (#1329)
+- remove Upgrade to Orkestra Premium copy and hide billing UI in HomeDetailsModal (#1332)
+- add estimatedWatts to Entity model for typecheck (#1319)
+- sync entity name/ID to HA, persist shutter inversion, fix sub-room mapping & dedupe room picker (#1319)
+- route scenario list queries properly, localize draft titles, and wire editor action (#1221)
+- align WidgetConfig entity action types, openEntityInfo options, and room title
+- exclude gates from shutter macros, add entity tooltips and settings link
+- deduplicate Maestro Aura voice messages and elevate capsule above sidebar
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- add 6.5-inch iPhone App Store screenshot preset (#1331)
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- align MaestroVoiceCapsule positioning expectations to 280px/72px
+- auto update working tree
+- align walkme-dashboard chrome hover test with #1199 (#1199)
+- decompose occupancy.service.ts into modular units (#1048)
+- decompose geminiLiveProxy into modular proxy units (#1052)
+- decompose dashboardConfig.service.ts into modular units (#1049)
+
+**Tickets:** #1048, #1049, #1052, #1199, #1221, #1225, #1319, #1321, #1329, #1330, #1331, #1332
+
 ## 1.8.274
 
 _Released: 2026-12-05_

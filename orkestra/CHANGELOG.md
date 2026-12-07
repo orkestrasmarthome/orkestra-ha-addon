@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.8.297
+
+_Released: 2026-12-07_
+
+### Features
+- add automated before/after video & screenshot proof pipeline (#1362)
+- add automated before/after video & screenshot proof pipeline (#1362)
+- add 3-stage arrival/departure modal, Maestro NLU, and web-portal E2E (#1275)
+- end-to-end Home Arrival, Approaching & Departure flow UI, Maestro NLU, WalkMe, i18n & E2E (#1275)
+- end-to-end Home Arrival, Approaching & Departure flow UI, Maestro NLU, WalkMe & E2E (#1275)
+- wire Azure OpenAI & Hebrew detailed plan in Stage 1 planner (#1351)
+- support Azure OpenAI & detailed Hebrew Stage 1 plan (#1351)
+- add task & GitHub issue delete, live card services & fix Stage 1 workflow (#1351)
+- remote task intake with images, live Telegram card & Cursor Stage 2 (#1351)
+
+### Bug Fixes
+- preserve hash route across transient connection errors in useAppBoot
+
+### Maintenance & DevOps
+- update activity guide line count and stabilize flaky parallel timeouts
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- document required Paddle API key scopes and secretRef policy
+
+**Tickets:** #1275, #1351, #1362
+
 ## 1.8.291
 
 _Released: 2026-12-06_

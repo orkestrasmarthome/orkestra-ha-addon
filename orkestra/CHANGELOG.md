@@ -1,5 +1,38 @@
 # Changelog
 
+## 1.8.306
+
+_Released: 2026-12-07_
+
+### Features
+- polish UI, expand mobile/addon coverage, modular mocks & multi-locale support
+- strict [y/N] duplicate ticket guard with warning banner (#1271)
+- redesign release changelog view and parse markdown (#1186)
+- redesign 2x2 lock toggle, live status, and device controls (#1371)
+- redesign monochrome lock widget with full controls and battery (#1371)
+- notify on remote device control while away with permissions & channel preferences (#1342)
+
+### Bug Fixes
+- replace em-dash with hyphen in visualHubScreen admin locale keys
+- persist AI consent from local-addon and await sync before chat (#1373)
+- suppress widget long-press menu on media volume +/- hold (#1372)
+- remove remaining wall-clock flake in lan-cloud-failover and drop untracked validates file
+- remove wall-clock timing flake in lan-cloud-failover spec
+- proxy feedback via brain-gateway, stabilize fetchFn, and fix typecheck (#1370)
+- route feedback to cloud-api and prefix local API paths under HA Ingress (#1370)
+- prevent infinite QR re-fetch loop in GlobalInviteModalHost (#1374)
+
+### Maintenance & DevOps
+- auto update working tree
+- capture wizard and mobile screenshots and update manifest
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+
+**Tickets:** #1186, #1271, #1342, #1370, #1371, #1372, #1373, #1374
+
 ## 1.8.297
 
 _Released: 2026-12-07_

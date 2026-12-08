@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.8.310
+
+_Released: 2026-12-08_
+
+### Bug Fixes
+- add Retry Stage 2 & failure reason UI, fix Project #2 GraphQL user query, warn on skipped Cursor webhook (#2)
+- ONVIF registry aliasing, WebRTC ICE/signaling hardening, and one-way audio controls (#1387)
+- close P0-P2 gaps in automated feedback-to-resolution pipeline
+- stop multipart MJPEG from freezing the dashboard (#1358)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+
+**Tickets:** #2, #1358, #1387
+
 ## 1.8.306
 
 _Released: 2026-12-07_

@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.8.315
+
+_Released: 2026-12-08_
+
+### Bug Fixes
+- separate signing and provisioning profile for OrkestraLiveActivity
+- harden two-stage AI feedback pipeline (dual-fire, auth, visual-proof, stage gates) (#1208)
+
+**Tickets:** #1208
+
+## 1.8.314
+
+_Released: 2026-12-08_
+
+- Maintenance and stability improvements.
+
 ## 1.8.313
 
 _Released: 2026-12-08_

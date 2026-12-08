@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.8.313
+
+_Released: 2026-12-08_
+
+### Features
+- add Cursor Cloud Agent Plan Mode for Stage 1 and Follow-up Build for Stage 2 (#1413)
+- replace active devices text alerts with iOS Live Activity & Android chronometer (#1343)
+- replace active devices text alerts with iOS Live Activity & Android chronometer (#1343)
+
+### Bug Fixes
+- verify Cursor webhook HMAC, sync PR open state, and auto-label visual-proof
+- run brain-gateway prisma generate in pr-visual-proof workflow
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #1343, #1413
+
 ## 1.8.310
 
 _Released: 2026-12-08_

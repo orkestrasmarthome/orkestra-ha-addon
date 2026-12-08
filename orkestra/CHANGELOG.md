@@ -1,5 +1,45 @@
 # Changelog
 
+## 1.8.326
+
+_Released: 2026-12-08_
+
+### Features
+- refine detail modal UX, sticky reply footer, unsaved guard, and visual proof (#1396)
+- responsive mobile cards for internal pages and translucent nav drawer
+- open, reply to, and delete requests in settings (#1396)
+- add single live-updating Telegram release card and admin create release trigger (#1422)
+- auto-run visual proof on PR open/update with skip-ci guard and issue title fallback (#1421)
+- sync and trim before/after proof videos to post-hydration ready frame (#1421)
+- support internal branch before/after videos and auto-playwright workflow (#1421)
+
+### Bug Fixes
+- keep Telegram captions valid when How to Test is long (#1397)
+- include lock in dashboard-runtime DeviceType
+- persist Home Assistant locks as type lock (#1392)
+- send language requests through the HA Ingress API prefix (#1394)
+- keep the hierarchy rail readable when it collapses (#1393)
+- stop the settings page from flashing a loading banner (#1397)
+- accept images in the settings report and attach client context (#1399)
+- label environments Development/Staging/Production with primary styling (#1395)
+- use Development label and primary pill styling across environments (#1395)
+- name the development environment Development (#1395)
+- use system accent on the system settings page (#1398)
+- extract Vitest 5 workspace & live-reporter failed file paths for rt -F and auto-retry
+- use absolute VISUAL_PROOF_OUT_DIR in pr-visual-proof workflow so BEFORE timing.json is preserved (#1421)
+- open phone navigation in a drawer so pages use the full width (#1410)
+- keep feedback tasks when deleting a linked GitHub issue (#1429)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- align agent workflow and branch conventions in .cursorrules
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- mandate Playwright visual-proof spec for UI changes in llm-context workflow (#1421)
+
+**Tickets:** #1392, #1393, #1394, #1395, #1396, #1397, #1398, #1399, #1410, #1421, #1422, #1429
+
 ## 1.8.318
 
 _Released: 2026-12-08_

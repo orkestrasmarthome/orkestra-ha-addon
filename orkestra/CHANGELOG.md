@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.8.318
+
+_Released: 2026-12-08_
+
+### Features
+- fix media live activity sync, lock-screen controls, and layout (#1430)
+
+### Bug Fixes
+- allow Stage 2 retry from FAILED and persist Telegram live card (#1432)
+- scroll older requests and open a searchable history (#1391)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #1391, #1430, #1432
+
 ## 1.8.315
 
 _Released: 2026-12-08_

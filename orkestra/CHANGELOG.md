@@ -1,5 +1,77 @@
 # Changelog
 
+## 1.10.8
+
+_Released: 2026-12-09_
+
+### Features
+- open dev->main PR on admin release and track CI in Telegram & Admin (Refs #1502) (#1502)
+- unified AI details modal, Hebrew stage persistence, and enriched GitHub feedback issues (#1498)
+- Cursor v1 Plan Mode, Stage 2 follow-up, Orkestra branches & live polling (Refs #1483) (#1483)
+- show ticket proof clips on the card
+- unify admin portal buttons to rounded square with transparent hover (#1459)
+- add proactive suggestions UX, consent bridge, lifestyle insight card, 15 locales & WalkMe (#1469)
+- add real-time behavior suggestion and insight dispatcher (#1468)
+- add real-time behavior suggestion and insight dispatcher (#1468)
+- open feedback modal from Maestro chat action and use cloud feedback pipeline (#1400)
+- add personal routine and transition behavior profiler (#1466)
+- add weekly behavioral baseline & lifestyle insights engine (#1467)
+- Human State Model V2 with hybrid home/away, pre-sleep, meal lifecycle, hosting & hysteresis (#1464)
+- add Proactive Suggestions V2 spec and behavioral SQLite schema (#1465)
+- add pre-flight suggestion validation layer and SQLite anti-nagging (#1463)
+- refine consent prompt triggers, banner layout, and test flags (#1462)
+- add explicit automation-write consent flow and stop silent HA writes (#1462)
+- unified FeedbackThread UI, IN_TESTING status & admin publicThread replies (#1460)
+- add IN_TESTING status, clearer names & auto dev/prod sync (#1460)
+- add read-only routine & human-state accuracy audit CLI (#1461)
+
+### Bug Fixes
+- compute next release version preview from actual dev package.json
+- compute next release version preview from actual dev package.json
+- remove backticks from PR_BODY in release.yml to prevent bash command substitution
+- add Homebrew bin to PATH before gh CLI in release.yml
+- ignore feature-branch CI runs in live release pipeline
+- prefer Open Maestro dock button over header popover in openChat
+- do not auto-open Maestro chat on first visit
+- keep the Maestro dock session-only (#1495)
+- keep the entrance tablet usable when devices fail to load (#1493)
+- control lock-screen media off Wi-Fi (#1488, #1492)
+- hide merge PR button once PR is merged (#1455)
+- send owner reports through the LAN brain (#1481, #1484)
+- isolate zone-scoped transition opportunities per zone
+- scope local transition patterns by zone and session gaps
+- count continuous activity heartbeats as single session opportunities
+- narrow nullable DeviceEvent fields in transition profiler
+- align dayType resolution with HouseMode REST_DAY/HOLIDAY (#1464)
+- fallback on P2022 missing ignoreCount in inspect:routine (#1461)
+- increase feedback payload limit, auto-compress screenshots, and align modal UI (#1453)
+
+### UI / UX & Improvements
+- unify all release & actions colors to primary and white opacity palette
+- distinct status labels with primary/white opacity palette on LivePipelineCard
+- use primary system color for release card success badge and progress bar
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- document local production SQLite snapshot path and safe usage
+- sort mocked device events chronologically in zone isolation test
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- enforce single-quoted PR bodies for zsh safety
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #1400, #1453, #1455, #1459, #1460, #1461, #1462, #1463, #1464, #1465, #1466, #1467, #1468, #1469, #1481, #1483, #1484, #1488, #1492, #1493, #1495, #1498, #1502
+
 ## 1.8.326
 
 _Released: 2026-12-08_

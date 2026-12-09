@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.10
+
+_Released: 2026-12-09_
+
+### Bug Fixes
+- fix sparse-checkout cone mode and refresh iOS provisioning profiles
+
 ## 1.10.8
 
 _Released: 2026-12-09_

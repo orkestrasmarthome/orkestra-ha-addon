@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.10.28
+
+_Released: 2026-12-10_
+
+### Features
+- Add dedicated 24h mobile activity graph with touch gestures and tap-to-inspect sheet
+- dynamic Lego-style arrival/departure rules on HA-native scenarios and GlassScenarioCard (#1363)
+
+### Bug Fixes
+- restore tap-visible audio/enlarge and in-app large view (#1523)
+- reset shared AudioContext in playReply test helper (#1533)
+- play maestro orb audio via Web Audio API to prevent iOS lockscreen player (#1533)
+
+### Maintenance & DevOps
+- auto update working tree
+- retrigger CI after flaky e2e connection refused (#1523)
+- retrigger CI after cancelled PR workflow (#1523)
+- cover tap chrome, enlarge contain, and stream rebind (#1523)
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #1363, #1523, #1533
+
 ## 1.10.23
 
 _Released: 2026-12-10_

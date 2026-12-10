@@ -1,5 +1,26 @@
 # Changelog
 
+## 1.10.23
+
+_Released: 2026-12-10_
+
+### Features
+- project future scheduled automations onto timeline (#1249)
+- render filtered category icons on axis with subtle masked duration bars (#1252)
+- add multi-category support, semantic icons and interactive category filters (#1252)
+
+### Bug Fixes
+- register LiveActivityPushTokenManager.swift with unique pbxproj IDs
+- stabilize future automation hover, floating icons and tooltip details (#1249)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+
+**Tickets:** #1249, #1252
+
 ## 1.10.21
 
 _Released: 2026-12-10_

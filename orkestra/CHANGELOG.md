@@ -1,5 +1,40 @@
 # Changelog
 
+## 1.10.21
+
+_Released: 2026-12-10_
+
+### Features
+- force Cursor Cloud Agents to use auto model by default (#1540)
+- enforce fail-closed timeline permissions and restricted UI state (#1251)
+- add real-time foreground sync and APNs Live Activity push (#1526)
+- open entity settings from media Live Activity tap (#1526)
+- keep one pinned Telegram card per task (#1521)
+
+### Bug Fixes
+- wire live_activity_push socket types and fix apn.Provider test mock
+- remove hyphens from outbound email copy (#1524, #1542)
+- type TrackedActiveDeviceMedia.volumeLevel for Live Activity sync (#1526)
+- show media Live Activity only while playing (#1526)
+- publish commanded playback to media Live Activity (#1525)
+- keep lock-screen play/pause glyph in sync (#1525)
+- add the missing language request button (#1520)
+- clarify the mobile feedback sheet (#1519, #1522)
+- isolate Telegram notify sparse-checkout into .notify-checkout subdir
+
+### Maintenance & DevOps
+- lock IN_TESTING status i18n for brain settings (#1527, #1543)
+- align resolveActivityVisibility fail-closed expectations to none (#1251)
+- save pending changes before merge
+- document playing-only media Live Activity and proof path (#1526)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #1251, #1519, #1520, #1521, #1522, #1524, #1525, #1526, #1527, #1540, #1542, #1543
+
 ## 1.10.10
 
 _Released: 2026-12-09_

@@ -1,5 +1,59 @@
 # Changelog
 
+## 1.10.48
+
+_Released: 2026-12-11_
+
+### Features
+- rename Media Player sources button label to Media (#1591)
+- unify Maestro orb and model connection across all pages and local-addon (#1587)
+- use developer triage email and show Developer badge for admin-opened feedback (#1585)
+- persist LAN camera auto-play state across dashboard visits
+- persist LAN camera auto-play state across dashboard visits
+- persist LAN camera auto-play state across dashboard visits
+- thread feedback status emails under one conversation (#1565)
+- add direct Cursor session and active branch links (#1572)
+- unify ActivityPageShell, ArrivalFlowModal and GlassTooltip header (#1556)
+- replace chat onboarding cards with WalkMe first-run flow and keep chat closed by default (#1325)
+- replace chat onboarding cards with WalkMe first-run flow and keep chat closed by default (#1325)
+- Hebrew Stage 1 plan prompt & clean Telegram card layout (#1482)
+- add dual color-coded sprint progress bars in gtt with days, sprints and epic exclusion (#1563)
+- add dual color-coded sprint progress bars in gtt (#1563)
+
+### Bug Fixes
+- hide broken img and show glass placeholder on snapshot error (#1530)
+- settle SSO auth without waiting for clerkLoaded and fix E2E /api/user/me mock (#1577)
+- use GlassInput prefix prop, guard nested Escape in drawer, and add screenshot zoom tests
+- handle stateless covers, direct execution, and modal clipping (#1532)
+- update arrival-flow & scenario-runtime mocks and mobile activity tap
+- stabilize future automation hover, floating device icons, white bar & tooltip details (#1550)
+- guard web-portal pairing code input with isEditable and timeout (#1354)
+
+### UI / UX & Improvements
+- remove cursor terminal icon and move compact card status to footer (#1572)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- fix unit tests across wizard, orb, modal, and feedback sync
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- save pending changes before merge
+- auto update working tree
+- add new user and free-tier all-platforms flow with video and fix AddonHeader null name (#1354)
+- auto update working tree
+
+**Tickets:** #1325, #1354, #1482, #1530, #1532, #1550, #1556, #1563, #1565, #1572, #1577, #1585, #1587, #1591
+
 ## 1.10.28
 
 _Released: 2026-12-10_

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.10.61
+
+_Released: 2026-12-12_
+
+### Features
+- unify self-hosted agent Telegram cards via cloud-api agent-sync (#1564)
+- add automatic Stage 1 planning and clean SIGINT exit to self-hosted agent (#1564)
+
+**Tickets:** #1564
+
 ## 1.10.59
 
 _Released: 2026-12-12_

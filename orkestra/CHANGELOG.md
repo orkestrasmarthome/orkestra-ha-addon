@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.10.59
+
+_Released: 2026-12-12_
+
+### Features
+- add UI visual-proof gate and Playwright runner to worktree-runner (#1618)
+- enforce feature-specific Playwright visual-proof specs in self-hosted dev agent (#1618)
+- autonomous agent implementation (#1608)
+- wire cloud auth, strict per-user OAuth, mail FSM guard & debug logs
+- add unified Cloud OAuth Email & Calendar integration for Google & Outlook (#456)
+
+### Bug Fixes
+- fix deterministic E2E and daemon unit test failures (#1614)
+
+### Maintenance & DevOps
+- isolate pr-visual-proof test from ambient GITHUB_TOKEN (#1564)
+- add atomic GitHub ref locking and stale lock reclamation to daemon (#1564)
+- fallback to Telegram when Stage 1 cloud sync returns 404 or fails (#1564)
+- require approved AI Stage 1 plan before self-hosted execution (#1564)
+- default self-hosted executor to Antigravity CLI (agy) (#1564)
+- add Gemini CLI executor, repo instructions, /ticket command and workflow optimization doc (#1564)
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #456, #1564, #1608, #1614, #1618
+
 ## 1.10.48
 
 _Released: 2026-12-11_

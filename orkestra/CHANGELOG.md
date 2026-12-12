@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.10.62
+
+_Released: 2026-12-12_
+
+### Features
+- add multi-account priority pool with quota-exhaustion ticket requeue (#1625)
+
+### Bug Fixes
+- default login-account.mjs to agy and handle spawn errors (#1625)
+- strip .env.agent secrets from rt test environment
+
+### Maintenance & DevOps
+- add unit tests for multi-account pool rotation and quota requeue (#1625)
+
+**Tickets:** #1625
+
 ## 1.10.61
 
 _Released: 2026-12-12_

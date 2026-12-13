@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.10.69
+
+_Released: 2026-12-12_
+
+### Features
+- unify 3-stage local agy pipeline with session resume and advisory PR risk report (#1640)
+
+### Bug Fixes
+- move useSystemInfo before early return in SettingsHub (#1570)
+- prevent brain-gateway tsx watch restarts in E2E & auth unlink spec (#1640)
+- symlink service generated/node_modules and quote executor path in worktree-runner (#1640)
+- polish speaker entity modal, open entity settings on widget tap & remove legacy MediaAdvancedModal (#1570)
+- align speaker entity player with MediaAdvancedModal and fix mobile entity settings clipping (#1570)
+- confirm wizard unlink, send auth before clearing jwt & wipe local admin profile
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- replace remaining gemini CLI reference with agy in llm-context
+- auto update working tree
+
+**Tickets:** #1570, #1640
+
 ## 1.10.62
 
 _Released: 2026-12-12_

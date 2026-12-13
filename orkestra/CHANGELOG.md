@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.10.77
+
+_Released: 2026-12-13_
+
+### Features
+- refine modal, default switch filtering, and kebab navigation (#1636)
+- fix active devices flicker, add full active devices modal & mobile live activity deep-link (#1636)
+- autonomous agy implementation (#1634)
+- autonomous agy implementation (#1659)
+
+### Bug Fixes
+- align agent PR format, Telegram direct tasks/replies, hybrid Stage 0 triage, and deduplicated screenshots (#1675)
+- isolate worktree shared dirs with APFS copy-on-write clones instead of symlinks (#693)
+- remove covers category from climate page (#1635)
+- mock mail-calendar client and hoist mocks in chat-context-builder test (#1670)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- remove em-dash from customScenarios locale strings (#1659)
+- remove worktree symlinks from #1634 branch (#1634)
+- auto update working tree
+
+**Tickets:** #693, #1634, #1635, #1636, #1659, #1670, #1675
+
 ## 1.10.70
 
 _Released: 2026-12-13_

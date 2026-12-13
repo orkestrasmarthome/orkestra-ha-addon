@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.10.79
+
+_Released: 2026-12-13_
+
+### Features
+- autoload .env.agent and gh auth token in daemon
+
+### Bug Fixes
+- prevent duplicate repoRoot quoting in resolveExecutorCommand and quote agent.env.example cmds
+
 ## 1.10.77
 
 _Released: 2026-12-13_

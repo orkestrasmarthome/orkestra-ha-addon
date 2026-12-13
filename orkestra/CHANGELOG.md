@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.10.70
+
+_Released: 2026-12-13_
+
+### Features
+- add 4-dot feedback lifecycle stepper, priority sorting, glow cards, Telegram sync & gf CLI
+
+### Bug Fixes
+- replace em-dash in feedbackSubstage_FAILED across locales
+
+### Maintenance & DevOps
+- align cursorRunPoller tests with single-message Telegram updates
+- auto update working tree
+- align lifecycle & single-message Telegram card tests
+
 ## 1.10.69
 
 _Released: 2026-12-12_

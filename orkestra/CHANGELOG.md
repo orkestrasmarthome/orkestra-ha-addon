@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.10.102
+
+_Released: 2026-12-14_
+
+### Features
+- add ticket reset & unclaimed open re-examination with centralized cloud Telegram delivery (#1723)
+- local-only AI agent pipeline, atomic ownership claims, 60s watchdog & explicit code-reading remote agent (#1723)
+- update Orkestra 3-arc app icon across all platforms (#1559)
+- modularize cross-platform brand icon generator and Play Store publisher (#1559)
+
+### Bug Fixes
+- expose admin DB backup in local-addon, guard remote relay, and include env/version in filename (#1725)
+- import asRecord and LockedFeedbackRow in agentTaskClaimReset.service.ts (#1723)
+
+### Maintenance & DevOps
+- enable R8, native debug symbols, and optional hardware features (#1726)
+- account for codeFiles fetch calls in githubRepoContext cache test (#1723)
+- auto update working tree
+- add agent and agn shortcuts for self-hosted daemon
+- remove unused Figma export SVG (#1559)
+- auto update working tree
+
+**Tickets:** #1559, #1723, #1725, #1726
+
 ## 1.10.96
 
 _Released: 2026-12-13_

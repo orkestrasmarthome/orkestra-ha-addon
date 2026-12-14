@@ -1,5 +1,50 @@
 # Changelog
 
+## 1.10.96
+
+_Released: 2026-12-13_
+
+### Features
+- support viewing, replying to, and deleting user feedback reports in Maestro Chat (#1531)
+- add admin SQLite database backup download (Refs #1707) (#1707)
+- add admin SQLite database backup download for diagnostics (Refs #1707) (#1707)
+- autonomous agy implementation (#1677)
+- expose system info and maintenance safely for guests (#1599)
+- autonomous agent implementation (#1593)
+- add language request side drawer, search/filter, and AI ticket promotion (#1633)
+
+### Bug Fixes
+- resolve LocalMember cloudUserId and ChatPanelProps onCaptureScreenshot typecheck (#1531)
+- use LoadingOverlay in TenancyGate instead of text spinner (#1603)
+- wire GridWidgetCard QuickActionEditor to quickActionPreferencesStore (#1583)
+- persist wizard nickname, cache onboarding TTS & prevent WalkMe replay (#1596)
+- block GUEST/FAMILY_MEMBER access to security route and spaces (#1601)
+- show app download fallback modal when Open in App fails on mobile (#1602)
+- isolate production (main) and staging (dev) across release center and telegram
+- always send local MP4 video to Telegram even when live card synced (#1660)
+- render WindOrbLoader with smooth radial gradients for Safari WebKit (#1694)
+- unblock Safari/iPhone Google OAuth callback and add timeout recovery (#1630)
+- enforce strict merge guards and reopen sync in ticket lifecycle (#1691)
+- fix runFeedbackTriageAndNotify bump option typing and test
+- force ipv4first DNS and bump telegram live card on manual triage resend
+- route all Telegram alerts via cloud-api and unify Language Request card (#1686)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+
+**Tickets:** #1531, #1583, #1593, #1596, #1599, #1601, #1602, #1603, #1630, #1633, #1660, #1677, #1686, #1691, #1694, #1707
+
 ## 1.10.79
 
 _Released: 2026-12-13_

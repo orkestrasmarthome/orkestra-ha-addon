@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.10.112
+
+_Released: 2026-12-14_
+
+### Features
+- autonomous agy implementation (#1747, #1751)
+- stream live pipeline logs and open partial Draft PR on gate failure
+- stream live pipeline logs and open partial Draft PR on gate failure
+- habit-driven & hardware-aware proactive suggestions (#1740)
+- add activity_insights notification category and 15-locale i18n (#1739)
+- add personal activity insights, monthly KPI stats, anomaly detector, and mute controls (#1739)
+- refine shower/sleep inference, bedroom leisure suppression, and remote control filtering
+
+### Bug Fixes
+- map activity_insights android notification channel (#1739)
+- preserve live messages when chat scope hydrates (#1735)
+- auto-init isolated macOS keychain, add Stage 0 & idle logs, and focus Telegram triage digest
+- split StateRowTrack layout, align morning wake-up, and fix typecheck
+- align timeline projection, room types, night sleep & kiosk exclusion (#1710)
+- preserve live replies when delayed history sync resolves (#1735)
+- defer blob URL revocation on database backup download
+
+### Maintenance & DevOps
+- auto update working tree
+- stabilize boiler chat navigation and confirm click (#1735)
+
+**Tickets:** #1710, #1735, #1739, #1740, #1747, #1751
+
 ## 1.10.102
 
 _Released: 2026-12-14_

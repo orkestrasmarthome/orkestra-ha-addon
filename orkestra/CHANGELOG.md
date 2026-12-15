@@ -1,5 +1,47 @@
 # Changelog
 
+## 1.10.127
+
+_Released: 2026-12-15_
+
+### Features
+- adapt modals for phone viewports with dvh, safe-area insets, and body scroll lock (#1764)
+- add custom notification sounds and channel routing across iOS, Android, cloud-api, and brain-gateway
+- add Swedish (sv) language support and new-language playbook (#1777)
+- add Swedish (sv) language support and new-language playbook (#1777)
+- glassy floating capture bar with cancel+X label (#1765)
+- add floating screen capture bar for deferred feedback screenshots (#1765)
+- sort open feedback buckets oldest-first for urgency (#1768)
+- separate user-action vs agent tasks, add hourglass age badge, and hide closed tickets by default (#1768)
+- embed live debug toggle in server update card & add audit log (#1775)
+- runtime debug log toggle with 15m TTL & live log viewer (#1775)
+- enable guest web remote control, GPS proximity radius, and LAN-only handoff (#1600)
+- autonomous agy implementation (#1770)
+- autonomous agy implementation (#1757)
+
+### Bug Fixes
+- wait for user-config PUT in time-format spec and align locale in lock visual proof
+- native iOS WKWebView screen capture and modern-screenshot fallback (#1765)
+- model fallback chain, waiting_quota visibility, descriptive branches, and English-only issues (#1782)
+- add agy model fallback chain and waiting_quota cooldown visibility (#1782)
+- embed primary screenshot inside Telegram Live Card (#1754)
+- harden appearance identity fallback and cover personal prefs overlay in resolved route test (#1770)
+- unify canonical user identity for per-user appearance sync across cloud, brain, and local-addon (#1770)
+- refine lock modal min-height scroll safety and async lock test (#1392)
+- fix lock control overlap and unify lock device/entity type (#1392)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- enforce LOG_LEVEL, clean noisy prod logs & add error rate-limiting (#1744)
+
+**Tickets:** #1392, #1600, #1744, #1754, #1757, #1764, #1765, #1768, #1770, #1775, #1777, #1782
+
 ## 1.10.112
 
 _Released: 2026-12-14_

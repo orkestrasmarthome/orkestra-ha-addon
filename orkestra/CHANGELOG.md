@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.10.130
+
+_Released: 2026-12-16_
+
+### Features
+- add cancel task button to Telegram live card (#1767)
+- autonomous agy implementation (#1742)
+- autonomous agy implementation (#1743)
+- autonomous agy implementation (#1786)
+
+### Bug Fixes
+- stack backup and live logs controls on mobile and remove magic words from mobile settings hub (#1766)
+- move database backup down and remove magic words card in brain settings (#1766)
+- isolate Vertex env to fallback attempt and clear default model (#1786)
+- update locale count assertion to 16 after adding Swedish (#1777)
+
+### Maintenance & DevOps
+- use real concurrent SQLite writes in HA event-storm test
+- assert update.* quarantine in dirty-home discovery (#1742)
+
+**Tickets:** #1742, #1743, #1766, #1767, #1777, #1786
+
 ## 1.10.127
 
 _Released: 2026-12-15_

@@ -1,5 +1,68 @@
 # Changelog
 
+## 1.10.150
+
+_Released: 2026-12-20_
+
+### Features
+- add Apple IAP (RevenueCat) subscriptions, staging/prod CI split & cloud sync (#1861)
+- add Apple IAP (RevenueCat) subscriptions & cloud sync (#1861)
+- add native Sign in with Apple for iOS (Guideline 4.8) (#1860)
+- add native Sign in with Apple for iOS (Guideline 4.8) (#1860)
+- fix brain ha.service imports, cloud watch relay, and watchOS sync refresh
+- add Apple Watch & Wear OS companion app, /api/watch APIs, and phone-to-watch sync (#1195)
+- set ILS localPrices to ~3x USD and add regional/zero-decimal currencies (#1820)
+- autonomous white-label smart vision engine setup with preflight checks (#1818)
+- add Polish (pl) locale and full-repo i18n parity checks
+- route gemini-free fallback via gemini CLI with isolated home (#1804)
+- connect self-hosted agent to gemini-free token pool (#1804)
+- unify plan-limits.json localPrices SoT with Paddle price sync (#1820)
+- add HA device discovery modal in layout settings and fix chat onboarding intent routing (#1256)
+- polish HomeDetail glass UI, modularize page, format dates, and replace native select (#448)
+- polish and unify icon system tokens across platforms (#444)
+- polish and unify icon system tokens across platforms (#444)
+- add quiet automation run notifications with anti-spam, deep link, and quick actions (#1763)
+- rename top tier to Premium and fix i18n allowlist (#1762)
+- update pricing tiers to Basic () / Plus () / Pro () with annual default (#1762)
+- finalize Gemini verifier fail-open creds and camera detection badge hover UX
+- wire camera detection UI, Gemini verifier toggle, and Maestro snapshot cards
+- add Maestro camera event queries, snapshot cards & detection settings UI (#1230, #1231)
+- implement unified camera detection wave 1 (#1226 #1558 #1227 #1228 #1229) (#1226, #1227, #1228, #1229, #1558)
+- implement unified camera detection wave 1 (#1226 #1558 #1227 #1228 #1229) (#1226, #1227, #1228, #1229, #1558)
+
+### Bug Fixes
+- unwrap Capacitor Purchases proxy and add glass purchase success modal with polling (#1861)
+- use apiFetch in camera detection settings and fallback room matching in query_camera_events
+- use transparent glass surface for SystemUnpairCard (#1720)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- align DUO yearly ILS assertion in paddleSyncPrices.test.ts (#1820)
+- add official WhatsApp Meta Cloud API spec (#1803)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add ecosystem apps matrix, per-platform UX spec & unified device management (#1196)
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- harden R8 resource keep rules, regression tests, and release verification docs (#1730)
+- save pending changes before merge
+
+**Tickets:** #444, #448, #1195, #1196, #1226, #1227, #1228, #1229, #1230, #1231, #1256, #1558, #1720, #1730, #1762, #1763, #1803, #1804, #1818, #1820, #1860, #1861
+
 ## 1.10.130
 
 _Released: 2026-12-16_

@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.10.153
+
+_Released: 2026-12-20_
+
+### Features
+- full ecosystem onboarding, Tuya QR, HA selectors, Zigbee/Matter & re-auth (#1832)
+- implement official Meta Cloud API integration and remove legacy whatsapp-web.js (#1845)
+
+### Bug Fixes
+- Glass UI, 17-locale i18n, TopBar, tab gating & guest My Homes for expired guest rejoin (#1874)
+- upgrade Android Kotlin to 2.1.20 for RevenueCat R8
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+
+**Tickets:** #1832, #1845, #1874
+
 ## 1.10.150
 
 _Released: 2026-12-20_

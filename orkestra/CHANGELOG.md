@@ -1,5 +1,39 @@
 # Changelog
 
+## 1.10.164
+
+_Released: 2026-12-21_
+
+### Features
+- add 32kbps ElevenLabs audio cache for de, fr, it, nl, pl, pt, sv (#1789)
+- add ScenarioKindAdapter registry, legacy arrival migration, and unified automations spec (#976)
+- expose notifications tab in kiosk, fix baseline guard & add visual proof (#1889)
+- add device-class filtering, staleness sweeper, and debug alerts (#1889)
+- calibrate proactive engine, wire V2 dispatcher & cleanup legacy scenarios (#1717)
+
+### Bug Fixes
+- wait for HA Ingress auth hydration and silent bootstrap before showing login (#1880)
+- resolve real add-on slug before triggering Supervisor update (#1879)
+- route debug settings via SmartNetwork, gate heartbeat deviceClass & fix push messageId (#1889)
+- serialize and hydrate cognitive matrix triggers in scenario editor (#1885)
+- fix manual scenario execution and automation run Chat/Push alerts (#1885)
+- harden HA Supervisor provisioning timeout recovery and white-label copy (#1841)
+
+### UI / UX & Improvements
+- split haDraftAdapter into focused modules for file-size guard (#1885)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add production provisioning inventory and go-live checklist (#1868)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- stabilize flaky Vitest and Playwright boiler chat tests (#1871)
+
+**Tickets:** #976, #1717, #1789, #1841, #1868, #1871, #1879, #1880, #1885, #1889
+
 ## 1.10.153
 
 _Released: 2026-12-20_

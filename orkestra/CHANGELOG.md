@@ -1,5 +1,62 @@
 # Changelog
 
+## 1.10.190
+
+_Released: 2026-12-22_
+
+### Features
+- autonomous agy implementation (#1941)
+- autonomous agy implementation (#1933)
+- autonomous agy implementation (#1929)
+- zero-touch Frigate/MQTT/face provisioning and camera selection UI (#1899, #1900)
+- expandable Maestro Guides categories and granular per-step reset (#1930)
+- group modal by rooms with search, disambiguation & multi-select (#1934)
+- show member avatars, tooltips and person details modal in EntityActivityLog (#1912)
+- add quick automation button for sensors in mobile settings (#1657)
+- live scheduled tasks, unified notifyPolicy & automations WalkMe (#1855)
+- live scheduled tasks, unified notifyPolicy & automations WalkMe (#1855)
+- public TestFlight & App Store distribution pipeline and dynamic download config (#1771)
+- public TestFlight & App Store distribution pipeline and dynamic download config (#1771)
+- unified Scenarios Hub with kind filters, badges & live tasks strip (#1886)
+- add background on-device Hey Maestro wake-word foreground service (#1257)
+- add background on-device Hey Maestro wake-word foreground service (#1257)
+- enforce 17-locale text-to-audio parity guard in rg and CI (#1908)
+- add unified enriched entity statistics across all component modals (#1825)
+
+### Bug Fixes
+- fix visual-proof e2e spec and sync switch-binding docs (#1933)
+- prevent HA Ingress 401 races and transient errors from sticking on login (#1926)
+- match TopBar BrandIcon size (h-7 w-7) to avatar and fix visual-proof spec (#1929)
+- polish What's New copy and prevent endless daily tip repetition (#1881)
+- localize iosTestFlightBadge in de, pl, sv, tr (#1771)
+- wire kindBadge prop on GlassScenarioCard & complete 17-locale i18n (#1886)
+- bail out of worker startup when foreground promotion fails (#1257)
+
+### UI / UX & Improvements
+- split MaestroOrbHost into useOrbWhatsNew and useOrbMessageDispatch (#1881)
+
+### Maintenance & DevOps
+- auto update working tree
+- save pending changes before merge
+- downgrade noisy routine logs to debug and rate-limit repeated warnings (#1741)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- align scenario chat E2E specs with in-place modal (#1883)
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- fix CI yaml indentation, clean script imports, and drop unrelated boiler spec edit (#1908)
+- auto update working tree
+- preserve ui-components exports in mocks
+
+**Tickets:** #1257, #1657, #1741, #1771, #1825, #1855, #1881, #1883, #1886, #1899, #1900, #1908, #1912, #1926, #1929, #1930, #1933, #1934, #1941
+
 ## 1.10.171
 
 _Released: 2026-12-22_

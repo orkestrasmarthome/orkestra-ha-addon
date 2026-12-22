@@ -1,5 +1,27 @@
 # Changelog
 
+## 1.10.171
+
+_Released: 2026-12-22_
+
+### Features
+- automated Paddle & Apple price sync with sanity guards, Telegram approval & alerts (#1835)
+- complete ElevenLabs audio cache for ar, hi, ko, ru, tr (#1896)
+- tighten proactive suggestions pre-flight, phrasing and feedback loop (#1807)
+
+### Bug Fixes
+- route remote /api/services & /api/entities via direct cloud relay and surface modal errors (#1901)
+- prevent WKWebView white safe-area gaps after exiting camera fullscreen (#1826)
+- prevent WKWebView white safe-area gaps after exiting camera fullscreen (#1826)
+
+### Maintenance & DevOps
+- auto update working tree
+- unify Sprint 6 name and remove Sprint 6 (Hardware)
+- centralize locale SoT and remove hardcoded Hebrew fallbacks (#1785)
+- auto update working tree
+
+**Tickets:** #1785, #1807, #1826, #1835, #1896, #1901
+
 ## 1.10.164
 
 _Released: 2026-12-21_

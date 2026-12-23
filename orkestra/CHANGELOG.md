@@ -1,5 +1,47 @@
 # Changelog
 
+## 1.10.207
+
+_Released: 2026-12-23_
+
+### Features
+- add Tuya OpenAPI automations export script and access guide (#1954)
+- enforce built-in feature blocking across core-logic, cloud-api, and brain-gateway (#1967)
+- align WalkMe card entrance animation and spotlight reduced-motion (#1962)
+- add subtle Web Audio micro-sound engine wired to soundEffects (#1961)
+- unify design tokens, system opacity scale, Heebo typography and i18n polish (#1959)
+- wire global reducedMotion to DOM and fix globals.css animations (#1960)
+- polish WidgetCard tactile feedback, migrate ModalShell to GlassModal, and tokenize GuestCountdown (#1958)
+- generalized device-to-device action linking with cycle detection, hop guards, and domain semantics (#816)
+- generalized device-to-device action linking with cycle detection, hop guards, and domain semantics (#816)
+- add room statistics panel, activity timeline & visitors (#1914)
+
+### Bug Fixes
+- resolve domain-aware gate open service and add relay diagnostics (#1951)
+- end-to-end UX polish, custom phrase alias matching & hub actions (#1808)
+- end-to-end UX polish, custom phrase alias matching & hub actions (#1808)
+- use mobile sheet placement for GlassModal dialogs and fix LTR alignment in FeedbackDetailModal (#1958)
+- filter ScheduledTask payload in JS for strict Prisma typecheck (#1920)
+- isolate boiler chat session, timer_control fixture, and scheduled tasks (#1920)
+- remove BrandIcon from MobileTopBar so mobile keeps wordmark only (#1949)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add admin feature & built-in app blocking architecture spec (#1279)
+- add Sprint 7 and Sprint 8 to ticket CLI and cloud-api schedule
+- auto update working tree
+
+**Tickets:** #816, #1279, #1808, #1914, #1920, #1949, #1951, #1954, #1958, #1959, #1960, #1961, #1962, #1967
+
 ## 1.10.190
 
 _Released: 2026-12-22_

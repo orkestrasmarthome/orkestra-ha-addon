@@ -3,7 +3,7 @@
 # (orkestra/config.yaml). Monorepo CI syncs this file there after each image build.
 # Docs: https://developers.home-assistant.io/docs/add-ons/configuration
 name: Orkestra
-version: "1.10.207"
+version: "1.10.224"
 slug: orkestra
 description: Smart Home AI Dashboard
 url: https://github.com/orkestrasmarthome/orkestra-ha-addon
@@ -12,7 +12,7 @@ arch:
   - amd64
 map:
   - data:rw
-  - config:ro
+  - config:rw
 startup: application
 # Start on boot enabled by default for new installs (user can still switch to manual).
 boot: auto
@@ -54,6 +54,7 @@ options:
   orkestra_instance_token: ""
   CLERK_JWT_KEY: ""
   CLERK_PUBLISHABLE_KEY: ""
+  enable_vision: false
 schema:
   home_assistant_url: str
   home_assistant_token: str?
@@ -62,5 +63,6 @@ schema:
   orkestra_instance_token: password?
   CLERK_JWT_KEY: str?
   CLERK_PUBLISHABLE_KEY: str?
+  enable_vision: bool?
 
 image: "ghcr.io/orkestrasmarthome/orkestra-core-{arch}"

@@ -1,5 +1,111 @@
 # Changelog
 
+## 1.10.224
+
+_Released: 2026-12-26_
+
+### Features
+- add real-time search input to Scenarios & Automations (#2044)
+- add optional auto-off duration timer to turn-on actions (#2053)
+- redesign feedback compact cards to prevent clipping (#2055)
+- local 0ms automation list fast-path & clickable edit modal (#2005)
+- add quick feedback button to TopBar and default platform to general (#2062)
+- unified UI action catalog, maestroContextStore & ScreenContext v2 (#2006)
+- wire Cloud PM triage, GitHub issue sync, fleet failover & local Azure fallback (#2027)
+- wire Run CI in Telegram & Admin Portal and clean #2027 split (#1837, #2027)
+- add cloud PM triage, GitHub issue sync, fleet failover, agent PRs & remote Run CI (#1837)
+- complete Wear OS bridge/UI and watchOS RTL, localization, refresh & complications (#1853)
+- autonomous agy implementation (#1980)
+- autonomous agy implementation (#1980)
+- sync periodic watch snapshots in WatchSyncHost (#1853)
+- sync periodic watch snapshots in WatchSyncHost (#1853)
+- add built-in feature access controls and nested scope rows (#1968)
+- admin feature blocking phase 2 UI, local-addon parity & WalkMe (#1968)
+- autonomous agy implementation (#1950)
+
+### Bug Fixes
+- wire cover inversion into compileScenario and default cover position/tilt in scenario builder (#2048)
+- apply inverted cover settings in HA-native automation compiler and decompiler (#2048)
+- collapse automation improvement suggestions banner by default (#2043)
+- reorder UnifiedTaskCard header so title sits next to icon and kind label below (#2047)
+- move granted consent status to minimalist shield icon next to filter (#2045)
+- polish search header layout and test selectors (#2044)
+- stack footerMeta on dedicated single-line row in GlassScenarioCard (#2046)
+- fix whitespace split regex in usePortalUserIdentity (#2042)
+- resolve user avatar & display name reliably in PortalUserButton (#2042)
+- fix EditTaskModal test mock, e2e selector, and i18n parity (#2050)
+- skip unsaved changes dialog when unchanged or empty (#2050)
+- open arrival scenarios in ArrivalRuleEditorModal instead of empty EditTaskModal (#2051)
+- convert Scenario Builder actions to ordered sequential steps (#2049)
+- enforce LTR order (Hours/Min/Sec) on solar offset grid (#2052)
+- redesign sun trigger offset inputs with Glass UI and localize Hours/Min/Sec (#2052)
+- resolve dishwasher entities dynamically from live HA state
+- use apiFetch for cleared action, support intensiv program and running/paused states
+- wire arrival/departure transitions, heartbeat arrival & debug push observability (#2056)
+- improve mobile responsive layout and stack consent banner (#2060)
+- normalize AC/boiler types and add APNs push-to-start (#2061)
+- include written and path in saveFrigateCameraSelection return type (#2067)
+- wire isVisionEnabled in vision-train-upload and clean architecture doc (#2067)
+- sanitize frigate.yml camera keys, enable config:rw and unify isVisionEnabled (#2067)
+- sync liveProtocol tool description and live instruction test (#2058)
+- always execute explicit turn-off for stateless/IR and unknown-state devices (#2058)
+- enable vertical scrolling on HA add-on Scenarios & Automations settings page (#2064)
+- enable vertical scrolling on HA add-on Scenarios & Automations settings page (#2064)
+- smooth scroll tracking for GlassTooltip and WalkMe overlays (#2063)
+- harden Maestro automation improvement rules and prune stale suggestions (#2065)
+- refine TopBar quick feedback tooltip placement and spacing (#2062)
+- enforce native sun trigger schema and prevent create_scenario error hallucination (#2029)
+- keep circular spotlight borderRadius for dashboard-maestro-orb (#2006)
+- fix regex guardrail, prevent core/experimental spec duplication, and sync docs (#2032)
+- revive dismissed drafts on create, fix focus highlight timer & live Maestro refresh (#1994)
+- persist live voice transcripts from orb and return clickable scenario link (#2002)
+- register WatchLocalization, sync active language, fix Kotlin smart-cast & restore #1852 docs (#1852, #1853)
+- read ffmpeg blackdetect from stderr, align hstack height, and fix visual-proof spec (#1980)
+- read ffmpeg blackdetect from stderr, align hstack height, and fix visual-proof spec (#1980)
+- normalize HA service names in automation tool patchers (#1991)
+- normalize HA service names and default chat automations to auto (#1991)
+- prevent hidden_id leak in automation list and false cloud disconnect on create (#1992)
+- use warning semantic tokens and fix visual-proof e2e spec (#1950)
+- support multi-device actions and device_ids in create_scenario (#1993)
+
+### UI / UX & Improvements
+- optimize rt runner with smart domain selection and RECORD_PROOF video gating (#2032)
+
+### Maintenance & DevOps
+- scope EditTaskModal unsaved-changes proof selectors to dialog (#2050)
+- save pending changes before merge
+- save pending changes before merge
+- add SolarTriggerPanel offset UI and 17-locale coverage (#2052)
+- save pending changes before merge
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- align pre-flight-validation unknown turn_off test with #2058 and clean #2067 doc (#2058, #2067)
+- add automated release verification, video digest & Hebrew Telegram summary architecture (#1953)
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- update collaboration workflow in llm-context.md
+- save pending changes before merge
+- sync unit, e2e experimental, and visual snapshot tests
+- sync 6 unit test suites and visual-hub admin locale keys with latest behavior
+- add ordered auto-flow layout & independent user config spec (#1957)
+- save pending changes before merge
+- auto update working tree
+- consolidate repo documentation and remove obsolete specs (#1956)
+- consolidate repo documentation and remove obsolete specs (#1956)
+- consolidate repo documentation and remove obsolete specs (#1956)
+- consolidate repo documentation and remove obsolete specs (#1956)
+- auto update working tree
+- wire Apple Watch Xcode target, Fastlane signing & Wear OS AAB release pipeline (#1852)
+- add deep UI, HA management & onboarding integration blueprint (#1955)
+- save pending changes before merge
+- auto update working tree
+- curate storybook catalog for widgets, modals & glass design system (#1979)
+- curate storybook catalog for widgets and glass design system (#1979)
+
+**Tickets:** #1837, #1852, #1853, #1950, #1953, #1955, #1956, #1957, #1968, #1979, #1980, #1991, #1992, #1993, #1994, #2002, #2005, #2006, #2027, #2029, #2032, #2042, #2043, #2044, #2045, #2046, #2047, #2048, #2049, #2050, #2051, #2052, #2053, #2055, #2056, #2058, #2060, #2061, #2062, #2063, #2064, #2065, #2067
+
 ## 1.10.207
 
 _Released: 2026-12-23_

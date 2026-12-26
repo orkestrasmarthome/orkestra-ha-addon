@@ -1,5 +1,53 @@
 # Changelog
 
+## 1.10.239
+
+_Released: 2026-12-26_
+
+### Features
+- add context-aware quick presets and localize arrival conditions (#2119, #2122)
+- gate local Stage 1 behind approval, harden Cloud Stage 0 triage, and enforce in agent commits (#2127)
+- add door lock/close, active speaker stop/off, and leaving-home vacuum preset (#2057)
+- add solar offset explanation and shared GlassDurationInput (#2112)
+- start week on Sunday for Hebrew/Israel locale across weekday and date pickers (#2113)
+- unify arrival rule editor modal with 3-step scenario editor (#2111)
+- enable full-size zoomable screenshot lightbox in RemoteTaskCreateModal (#2054)
+- add Quick Feedback action to '+' Quick Create menu (#2041)
+
+### Bug Fixes
+- align baseline-patterns integration test with #2107 read-only synthesis (#2107)
+- align CustomScenariosPanel tests with 3-step Magic Words editor
+- deduplicate header, unify touch scroll, and add fullscreen mobile builder (#2120, #2121, #2124)
+- add full 17-locale translations and winter exception for de/nl (#2119, #2122)
+- layer entity modal above picker, LIFO Escape, and add device icon tooltip (#2118)
+- use system accent color for camera recognition save confirmation (#2110)
+- stop legacy baseline/mined/sequence writers from recreating HA Scenario rows (#2107)
+- open dedicated media control modal from Media Live Activity deep link (#2040)
+- set floating orb spotlight padding to 20px and update tests (#2066)
+- align and style maestro orb spotlight ring (#2066)
+- resolve flaky dispatcher timeout, UnifiedTaskCard layout assertion, and video guardrail
+- fix away presence detection and debug push reporting (#2025)
+- preserve hash query on boot sync and prevent focus highlight reset (#1994)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- remove stuck scenario picker proof spec (#2118)
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- auto-save and push pending changes after 10s in sm
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+
+**Tickets:** #1994, #2025, #2040, #2041, #2054, #2057, #2066, #2107, #2110, #2111, #2112, #2113, #2118, #2119, #2120, #2121, #2122, #2124, #2127
+
 ## 1.10.224
 
 _Released: 2026-12-26_

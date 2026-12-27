@@ -1,5 +1,78 @@
 # Changelog
 
+## 1.12.12
+
+_Released: 2026-12-27_
+
+### Features
+- replace welcome screen icon with 3D brand icon (#2181)
+- HA-native automations parity for sun offset, weekdays, multi-trigger, seconds delay, and cover stop (#1986)
+- VIP home benefits management, glass UI, autocomplete & notifications (#2163)
+- external automations importer framework & Tuya wizard (#1985)
+- add cover numeric input, card context menu, and editor shortcuts (#1995)
+- add room/zone management and HA integration/add-on admin tools (#2011)
+- expose Zigbee/Matter direct pairing tool and post-install summary card (#2010)
+- dynamic tool filtering and feedback tool consolidation for Vertex 40-tool limit
+- render interactive HA Config Flow and QR card in chat (#2009)
+- add diagnose_home_health tool and integration recovery actions (#2008)
+- real-app visual proof, layout bridge wiring & E2E real-app guardrail (#2007)
+- conversational dashboard layout control with undo (#2007)
+- keep expired guest homes visible with rejoin view, expired badge and remove action (#2156)
+- keep expired guest home selectable with rejoin view and expired badge (#2156)
+- smartwatch home widgets parity and isolated watch JSON config (#1851)
+- add HA device discovery & onboarding scan from Mapping (#2149)
+
+### Bug Fixes
+- deliver chat + push for all automations and enforce inApp chat toggle (#2183)
+- sync capsule replies, keep input focused, and fix Vertex tool schema & 40-tool cap (#2179)
+- align Maestro text capsule feedback and sync with chat (#2179)
+- keep fallback targets flush at 0px and scope cue padding (#2162)
+- add selective 8px spotlight padding for tight and circular targets (#2162)
+- localize external import strings across all 17 locales (#1985)
+- use GitHub REST API instead of GraphQL in release and CI auto-merge (#2186)
+- fix YAML indentation in release.yml PR_BODY (#2186)
+- fix admin release trigger, CI action_required block, and live pipeline tracking (#2186)
+- resolve brain-gateway typecheck errors in haAdmin and homeStructure tools (#2011)
+- expose renderHaFlowCard on ChatPanelProps (#2009)
+- sync localJwt immediately on token update and harden watch snapshot cache
+- remove 3-4000 char limit with non-blocking confirm modal (#2139)
+- remove 3-4000 char limit on remote tasks and feedback (#2139)
+- add quickAction mock in watch routes test and use GlassSwitch onCheckedChange (#1851)
+- sync and render user avatar URL across cloud, brain, and local-addon (#2135)
+- skip background home roster calls on /app/pair before pairing (#2146)
+- constrain desktop settings flex container for vertical scroll (#2145)
+- constrain desktop settings flex container for vertical scroll (#2145)
+- bundle walkme MP3 assets and resolve HA Ingress audio base path (#2143)
+- guard optional scrollIntoView in PairingGuideShell (#2141)
+- prevent pairing overlay from blocking clicks on /app/pair (#2141)
+- stop /guest/join redirect loop and allow FREE cloud relay (#2142)
+- enforce WizardGuard on calibration and clean unpair redirect (#2140)
+- zero-touch Supervisor MQTT, go2rtc host, and Frigate Safe Mode verification (#2138)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- preserve existing myFeedback unit tests alongside consolidated manage_my_feedback tests
+- save pending changes before merge
+- auto update working tree
+- add 3D home view discovery & floorplan-to-3D spec (#2022)
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- add addon avatar visual proof spec and register in domain-map (#2135)
+- clean up boot/reconnect log noise and remove stray root files (#2147)
+- silence Energy DEBUG spam, boot noise, and WhatsNew wizard logs (#2147)
+- remove unused buildGuestExpiredJoinPath and consolidate e2e domain-map
+- fix experimental visual proofs and remove obsolete flaky proofs
+
+**Tickets:** #1851, #1985, #1986, #1995, #2007, #2008, #2009, #2010, #2011, #2022, #2135, #2138, #2139, #2140, #2141, #2142, #2143, #2145, #2146, #2147, #2149, #2156, #2162, #2163, #2179, #2181, #2183, #2186
+
 ## 1.10.239
 
 _Released: 2026-12-26_

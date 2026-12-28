@@ -1,5 +1,35 @@
 # Changelog
 
+## 1.12.37
+
+_Released: 2026-12-28_
+
+### Features
+- move anomaly rules to notifications with multi-condition UI & auto-save (#2259)
+- configurable camera anomaly rules, local clips & alert dispatch (#2259)
+- add media library picker to media_play step (#2241)
+- add local vs server agent choice after issue creation (#2253)
+- add Telegram CI failure alert with force-release and ticket actions (#2250)
+
+### Bug Fixes
+- resolve oxlint warning and complete 17-locale i18n parity (#2259)
+- stop bypassing localAuthMiddleware on /api/activity and /api/presence (#2220)
+- import adminTriggerLocalFeedbackAgent from adminFeedbackActions controller (#2253)
+- refresh live frames with cache-busting and show updating banner (#2221)
+- move CI failure metadata fields to SyncReleaseStageInput (#2250)
+
+### Maintenance & DevOps
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- i18n(admin): translate local vs server agent dispatch strings across all 17 locales (#2253)
+- auto update working tree
+- enforce zero lint warnings and strict unused TS checks in rg
+- auto update working tree
+
+**Tickets:** #2220, #2221, #2241, #2250, #2253, #2259
+
 ## 1.12.33
 
 _Released: 2026-12-28_

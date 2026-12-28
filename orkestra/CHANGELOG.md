@@ -1,5 +1,66 @@
 # Changelog
 
+## 1.12.33
+
+_Released: 2026-12-28_
+
+### Features
+- add 2D room photo view, normalized hotspots, brain storage & i18n (#2213)
+- add 2D room photo view, normalized hotspots, brain storage & i18n (#2213)
+- implement 3D home view phase 2A schema, cloud/brain sync & vision extraction (#2171)
+- complete independent user config API, entitiesReady guard, and room category frames (#1957)
+- ordered auto-flow grid and independent user config (#1957)
+- enable Maestro management actions and live refresh during setup (#2209)
+- remove X icon from WalkMe/Maestro bubble and dismiss on backdrop click (#2206)
+- show clear sign-in required message in Maestro (#2207)
+- refine billing WalkMe spotlight, VIP/free copy & HomeDetailsModal plan (#2208)
+- show VIP benefit, active plan and trial CTA in Account step (#2208)
+- add vehicle/EV dashboard widget, HA taxonomy, i18n, and WalkMe (#2200)
+- canonical system-room filter, i18n category picker, home seeding and transparent footer (#2180)
+- redesign watch layout settings with unified widget grid and add modal (#2180)
+- add default digital assistant VoiceInteractionService and settings row (#1921)
+
+### Bug Fixes
+- guard expired session tokens, wire BrainSettings fetchFn, and persist avatarUrl (#2218)
+- reduce top spacing and consolidate header in mobile settings subpages (#2219)
+- use AuthenticatedRequest req.user.userId and brain getPairingStatus (#2171)
+- support inverted covers, filter home speakers only, and unify editor UI (#2216)
+- stabilize billing summary effect & test assertions (#2208)
+- resolve Cloud actingUserId and handle 403 FEATURE_BLOCKED (#2204)
+- actionable beh_ push actions/tag, activity decay tick, and proactive TTL regression test (#2184)
+- resolve target shape and padding for trigger-walkme events (#2205)
+- tighten circular spotlight ring padding on TopBar icon buttons (#2205)
+- align unanswered cognitive suggestion TTL with 60m backend expiry
+- update welcome 3D snapshots and fix wizard discovery JWT key (#2149)
+
+### UI / UX & Improvements
+- extract AdvancedMediaPlayerWidgetView and MediaBrowserModalView (#1999)
+
+### Maintenance & DevOps
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- remove stray orkestra@1.12.21 file and obsolete billing MP3s (#2208)
+- auto update working tree
+- update dashboardGuideScript widget hint count to 25/49
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- migrate remaining ubuntu-latest workflows to self-hosted runners (#2203)
+- update llm-context workflow rules
+- auto update working tree
+
+**Tickets:** #1921, #1957, #1999, #2149, #2171, #2180, #2184, #2200, #2203, #2204, #2205, #2206, #2207, #2208, #2209, #2213, #2216, #2218, #2219
+
 ## 1.12.12
 
 _Released: 2026-12-27_

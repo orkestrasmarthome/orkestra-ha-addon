@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.12.39
+
+_Released: 2026-12-28_
+
+### Features
+- add single-command Pre-Roll PCM buffering, mic-ready ping, and suppress Gemini output audio (#1769)
+- single-command Maestro Live with local replyPool and 0-token fallback (#1769)
+- detect local dev env, filter listScenarios by env, and force approval gate in non-prod (#1989)
+
+### Bug Fixes
+- wire env alias helpers and remove unused prefix constants (#1989)
+
+### Maintenance & DevOps
+- auto update working tree
+- isolate staging and production HA automation namespaces (#1989)
+
+**Tickets:** #1769, #1989
+
 ## 1.12.37
 
 _Released: 2026-12-28_

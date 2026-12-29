@@ -1,5 +1,83 @@
 # Changelog
 
+## 1.12.56
+
+_Released: 2026-12-29_
+
+### Features
+- add Remote Family Member preset with camera, activity, and push privacy (#2280)
+- polish single-command live replies, follow-up choices, chat history & speech language lock (#2273)
+- polish single-command live capsule replies, follow-up choices & chat history persistence (#2273)
+- add production hotfix workflow from release tags (#2281)
+- isolate HA staging and production ports, mDNS, helpers, and frigate config (#2264)
+- support scheduled VIP benefit delivery (#2269)
+- add super admin feature flags, gradual rollout and telemetry (#2279)
+- bulk category/zone actions, sub-scenarios, localized scopes & manual trigger bypass (#1987)
+- add bulk category/zone actions and sub-scenario invocation (#1987)
+- add Phase 2B 2D Quick-Fix, lazy multi-floor 3D viewport and device placement (#2172)
+- per-pair opt-in switch mirror detection and switch_binding import (#1988)
+- add end-to-end Maestro & Admin Portal home health check (#2310)
+- refine zero-config fingerprints, parallel AI enricher & revert control tests (#2302)
+- add zero-config fingerprinting, display name synthesizer, AI enricher and revert control (#2302)
+- add localized default setup rooms, language refresh, and hide empty rooms (#2299)
+- keep Unmapped button always clickable and support map-later flow (#2303)
+- restrict FREE plan users to STT and text-only (disable live voice) (#2298)
+
+### Bug Fixes
+- pass numeric hostPort to resolveAutomationEnvironment in systemDiagnostics (#2264)
+- repair automation-namespace test syntax and ActionDraft import (#1987)
+- fallback to available locale captures in Visual Hub for tablet and mobile screens (#2251)
+- fix program options fallback, control buttons, and error feedback (#2309)
+- allow typing spaces in New Room modal inside EntityCard (#2283)
+- eliminate UI lag, redundant re-renders and stacked blurs in setup wizard (#2285)
+- unblock cold-start heuristic candidates and expose noCandidateReason diagnostics (#2297)
+- ensure FREE subscription on home creation, surface VIP benefits in onboarding, and add admin home assignment (#2284)
+- ensure baseline FREE subscription on home creation and surface VIP benefits during onboarding (#2284)
+- remove leftover onPatchMember prop in HomeDetailPage (#2292)
+- exclude hidden/settings-only devices from wizard step 4 completion gate (#2282)
+
+### UI / UX & Improvements
+- revert cloud-api language plasters & fix doc protocol name (#2273)
+- cache entity search haystacks and show search spinner (#2285)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- fix 8 persistent vitest and experimental e2e failures
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- save pending changes before merge
+- auto update working tree
+- remove obsolete premium seat gating and admin toggle (#2292)
+- auto update working tree
+
+**Tickets:** #1987, #1988, #2172, #2251, #2264, #2269, #2273, #2279, #2280, #2281, #2282, #2283, #2284, #2285, #2292, #2297, #2298, #2299, #2302, #2303, #2309, #2310
+
 ## 1.12.39
 
 _Released: 2026-12-28_

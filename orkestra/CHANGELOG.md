@@ -1,5 +1,130 @@
 # Changelog
 
+## 1.12.95
+
+_Released: 2027-01-01_
+
+### Features
+- add 4-point perspective interactive zones and category overlays (#2440)
+- centralized issue management, sprints, N:1 GitHub sync, worker claims & agent token tracking (#2428)
+- complete 2D room model editor, cloud sync, HEIC support and room-scoped DnD (#2358)
+- complete 2D room photo, cloud sync, room_summary bg, feature flag & WalkMe (#2358)
+- complete 2D room photo, cloud sync, room_summary bg, feature flag & WalkMe (#2358)
+- add MCP OAuth 2.1, Muse Poppy, Google Home C2C, local HomeKit bridge & Integrations Hub UI (#2390)
+- instant post-SSO SPA entry and non-blocking shell hydration (#2409)
+- bidirectional Apple Watch sync and connection status card (#2392)
+- wire 3D Home View routing, live persistence & WalkMe audio (#2371)
+- enforce supported channels per category and replace channel labels with icon tooltips (#2381)
+- live voice self-healing parity and one-tap chat recovery cards (#2356)
+- enforce FREE send-only + push reply, paid two-way, and disable proactive alerts (#2379)
+- finalize Android TV voice overlay flow and clean idle screen (#1258)
+- add Echo Dot TECHO5 metadata and experimental Alexa Skill bridge (#1259)
+- automated post-release smoke verification, video digest & Hebrew Telegram summary (#1953)
+- restore integrations step with M2M OAuth proxy and feature flags (#2148)
+- wire CarPlay & Android Auto settings, native bridges, and brain routes (#1823)
+- support multi-home switching and per-home alerts (#1866)
+- add tray icon, global voice hotkey, native notifications, and unified Clerk auth (#457)
+- phase 4 WebGL budgets, instanced fixtures, Maestro focus & E2E proof (#2174)
+- phase 4 WebGL budgets, instanced fixtures, Maestro focus & E2E proof (#2174)
+- 3D home view phase 3 live HA states, direct controls & smart camera
+- wire 2D room photo UI, hotspot editor, auth-safe media, and fail-closed RBAC
+- add Maestro self-healing diagnostics, guarded auto-repair, and fast-path bypass (#2320)
+- add Maestro self-healing diagnostics and guarded auto-repair (#2320)
+- add shabbat_info and day_info widgets with Friday-only filter (#2322)
+
+### Bug Fixes
+- filter and deprioritize unavailable HA entities (#2362)
+- resolve opaque entity ids and normalize create_ha_automation payloads (#2406)
+- remove redundant fallback in serviceData spread (#2391)
+- enable climate toggle on entity cards and fix widget mode menu portal (#2391)
+- allow read-only HA automation import when write consent is denied
+- exit edit mode on page navigation and block preview edit listeners (#2411)
+- localize Meta AI guardrail reply across all 17 locales (#1867)
+- wait for Clerk authLoaded in SsoCallback and clear home cache on logout (#2360)
+- handle clock skew, Turnstile container, and auth timeouts (#2360)
+- prevent false brain-offline latch after onboarding and handle tunnel status probe (#2368)
+- bypass fast-path for automation creation and rule utterances (#2363)
+- optimize large HA onboarding, gzip compression, entity caching & relay payload (#2365)
+- sync home-anchored plans to Clerk, Brain READY, and local-addon Live Voice (#2361)
+- attribute admin-portal feedback reports to developer across issue, triage, and telegram (#2347)
+- resolve typecheck strictness and sync ResyncCameraStreamClientAction (#2320)
+- preserve camera clipUrl, persist chat alerts, and add test-alert endpoint (#2335)
+- show AI consent modal only on real AI usage or demo mode (#2267)
+- show AI consent modal only on real AI usage or demo mode (#2267)
+- hide delayed WalkMe spotlight ripple before animation starts (#2248)
+
+### UI / UX & Improvements
+- extract printCompactTable to keep registry.service under 1000 lines (#2365)
+
+### Maintenance & DevOps
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- isolate localStorage in ConnectedHome3DPage test
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- call cleanup in WatchSyncHost.test.tsx afterEach (#2392)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- add local IR runbook and Orkestra IR Remote Wizard spec (#2401)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- hide cameras card by default until redesigned (#2148)
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- configure Azure prod/staging env vars and update #1848 runbook (#1848)
+- save pending changes before merge
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- auto update working tree
+- save pending changes before merge
+- auto update working tree
+- save pending changes before merge
+
+**Tickets:** #457, #1258, #1259, #1823, #1848, #1866, #1867, #1953, #2148, #2174, #2248, #2267, #2320, #2322, #2335, #2347, #2356, #2358, #2360, #2361, #2362, #2363, #2365, #2368, #2371, #2379, #2381, #2390, #2391, #2392, #2401, #2406, #2409, #2411, #2428, #2440
+
 ## 1.12.56
 
 _Released: 2026-12-29_
